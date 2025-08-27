@@ -35,15 +35,15 @@ If you require reliable advice and want to have access to authentic corporate pl
 
 
 ## FAQs
+
 **Q1. What is the minimum size of corporate plots available on Yamuna Expressway?**
+A: The minimum size starts from 500 sq. ft., going up to several acres, depending on project allocation.
 
- A: The minimum size starts from 500 sq. ft., going up to several acres, depending on project allocation.
 **Q2. Are corporate plots near Jewar Airport a good investment?**
+A: Yes, due to the airport’s global connectivity, these plots will witness skyrocketing demand from MNCs and industries.
 
- A: Yes, due to the airport’s global connectivity, these plots will witness skyrocketing demand from MNCs and industries.
 **Q3. How is Yamuna Expressway better than Gurugram for corporate investments?**
+A: It offers lower entry costs, planned infrastructure, and higher growth potential compared to saturated markets like Gurugram.
 
- A: It offers lower entry costs, planned infrastructure, and higher growth potential compared to saturated markets like Gurugram.
 **Q4. Can startups also invest in corporate plots here?**
-
- A: Absolutely. Smaller plot sizes are available, making it a smart choice even for emerging businesses.
+A: Absolutely. Smaller plot sizes are available, making it a smart choice even for emerging businesses.
