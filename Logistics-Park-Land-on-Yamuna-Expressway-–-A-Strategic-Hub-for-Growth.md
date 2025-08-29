@@ -21,13 +21,23 @@ With India becoming a global manufacturing hub under initiatives like Make in In
 ## Why Choose ERM Global Investors?
 When it comes to navigating YEIDA’s land allocations and securing the best logistics park plots, **[ERM Global Investors](https://www.ermglobalinvestors.com/)** is a trusted partner. With years of expertise in handling **commercial and industrial land** deals, **ERM Global Investors** provides transparent services, verified plots, and hassle-free documentation. They bridge the gap between investors and YEIDA projects, ensuring you get the right land in the right sector.
 ### Frequently Asked Questions
+
 **Q1. Where are the logistics park lands located on the Yamuna Expressway?**
+
 The logistics park land is primarily in YEIDA sectors like Sector 28, 29, and nearby dedicated logistics zones, directly connected to the expressway.
+
 **Q2. What are the available plot sizes?**
+
 Plot sizes usually start from 2,000 sq. mtrs and go up to 20,000 sq. mtrs or larger, depending on the requirement.
+
 **Q3. How close are these parks to Jewar Airport?**
+
 Most logistics sectors are within a 10–12 km radius of the Jewar Airport, making cargo handling extremely convenient.
+
 **Q4. Are these plots affordable compared to Delhi NCR?**
+
 Yes, prices along the Yamuna Expressway are still lower compared to Delhi, Gurugram, or central Noida, making them an attractive investment option.
+
 Q5. Who can help me buy logistics park land near the Yamuna Expressway?
+
 **[ERM Global Investors](https://www.ermglobalinvestors.com/)** specializes in YEIDA plots and can guide you with verified options, documentation, and end-to-end support.
