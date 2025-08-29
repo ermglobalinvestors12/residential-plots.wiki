@@ -38,6 +38,6 @@ Most logistics sectors are within a 10–12 km radius of the Jewar Airport, maki
 
 Yes, prices along the Yamuna Expressway are still lower compared to Delhi, Gurugram, or central Noida, making them an attractive investment option.
 
-Q5. Who can help me buy logistics park land near the Yamuna Expressway?
+**Q5. Who can help me buy logistics park land near the Yamuna Expressway?**
 
 **[ERM Global Investors](https://www.ermglobalinvestors.com/)** specializes in YEIDA plots and can guide you with verified options, documentation, and end-to-end support.
