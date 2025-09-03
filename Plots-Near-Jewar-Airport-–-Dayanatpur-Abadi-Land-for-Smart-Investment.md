@@ -57,11 +57,11 @@ The Dayanatpur abadi land plots near Jewar Airport offer a rare chance to invest
 
 **Q2. What are the available plot sizes?**
 
- Plot sizes range from 50 sq. yard to 1000 sq. yard.
+ Plot sizes range from 250 sq. yard to 500 sq. yard.
 
 **Q3. What is the current price of plots in Dayanatpur?**
 
- Prices are around ₹15,000 to ₹20,000 per sq. yard.
+ Prices are around ₹65,000 to ₹70,000 per sq. yard.
 
 **Q4. Is this land suitable for both residential and commercial use?**
 
